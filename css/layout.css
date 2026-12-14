@@ -189,7 +189,8 @@ body {
   animation-delay: 1.75s;
 }
 .main-visual video {
-  height: 100vh;
+  height: 100%;
+  width: 100%;
   -o-object-fit: cover;
      object-fit: cover;
 }
